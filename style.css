@@ -1,0 +1,412 @@
+/* RESET STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* BASE STYLE */
+body {
+    background-color: #e4eff9;
+    height: 500px;
+    min-height: 100vh;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+
+.header {
+    position: static;
+    width: 100%;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.nav-link {
+    background-color: #4A9D44;
+    border-radius: 10px;
+    margin: 20px;
+    color: black;
+    padding: 10px;
+    width: 100px;
+    text-align: center;
+}
+
+
+.logo_pagina {
+    width: 100px;
+    margin-left: 100px;
+}
+
+/* Index */
+
+.continut {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    margin: 50px 0;
+    margin-bottom: 100px;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.continut .text__profil h2 {
+    font-size: 40px;
+}
+
+.continut .text__profil {
+    flex: 5;
+}
+
+.poza_profil img {
+    width: 320px;
+    border-radius: 10%;
+    justify-content: right;
+}
+
+
+.skills .cells img {
+    height: 100px;
+    width: 100px;
+}
+
+.skills {
+    padding: 0 100px;
+    margin-bottom: 100px;
+}
+
+.skills h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+.skills .text_skills {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.skills .cells {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skills .cells .cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    width: 200px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: 1.5px solid;
+    border-radius: 5px;
+}
+
+.skills .cells .cell img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 2px;
+}
+
+
+/* Contact */
+
+.contact .contact__text {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    margin: 50px 0;
+    margin-bottom: 100px;
+}
+
+.contact .contact_links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    font-size: 20px;
+}
+
+.contact .contact_links .cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid;
+    border-radius: 3px;
+    margin: 1px;
+    width: 140px;
+    height: 30px;
+    transition: all 0.2s;
+}
+
+
+input[type=text],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+}
+
+.container {
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+}
+
+input[type=submit] {
+    background-color: #55a251;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+
+}
+
+input[type=submit]:hover {
+    background-color: #467144;
+}
+
+.column {
+    display: flex;
+    width: 50%;
+    margin-top: 20px;
+    margin: auto;
+    padding: 20px;
+    justify-content: center;
+
+}
+
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Hobby */
+.hobby .text_hobby {
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.text_hobby span {
+    color: #f74c57;
+    transition: all 0.2s ease-in-out;
+}
+
+.hobby_info {
+    margin: auto;
+}
+
+/* Despre */
+.despre .text_despre {
+    padding: 0 50px;
+    margin: 50px 0;
+    margin-bottom: 100px;
+    align-items: center;
+    gap: 40px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.wrapper iframe {
+    height: 320px;
+}
+
+
+.despre .text_despre h2 {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.despre .text_cv {
+    font-size: 15px;
+}
+
+.text_cv h3 {
+    font-size: 18px
+}
+
+.bosch {
+    color: #ca2530;
+}
+
+.bosch:hover {
+    color: #f74c57;
+    transition: all 0.2s ease-in-out;
+}
+
+.atestat {
+    color: #897BC1;
+}
+
+.atestat:hover {
+    color: #73689e;
+    transition: all 0.2s ease-in-out;
+}
+
+.despre .text_despre span {
+    color: #262867;
+}
+
+.despre .text_despre span:hover {
+    color: #575bc3;
+    transition: all 0.2s ease-in-out;
+}
+
+
+footer {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.898);
+    margin-top: auto;
+    background-color: rgb(34, 48, 57);
+}
+
+.galerie {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.galerie img {
+    width: 100%;
+    display: block;
+    border-radius: 6px;
+}
+
+/* imaginea mare */
+.galerie .main {
+    display: block;
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+
+.galerie .main img {
+    max-height: 450px;
+    object-fit: cover;
+    border: solid 2px black;
+}
+
+/* miniaturi */
+.galerie .thumbs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.galerie .thumbs a {
+    flex: 1;
+    border-radius: 10px;
+    border: solid 2px black;
+}
+
+.galerie .thumbs img {
+    height: 100px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.text_galerie {
+    text-align: center;
+    font: inherit;
+    font-size: 25px;
+    color: #191a40;
+}
+
+.text_galerie span:hover {
+    color: #0303c6;
+    transition: all 0.2s ease-in-out;
+}
+
+#galerie_body {
+    background-image: url(img/141585886_3650023391745570_7079987237854213000_n.jpg);
+}
+
+
+/* MEDIA QUERIES */
+
+@media (max-width:800px) {
+    .nav-link {
+        background-color: #4A9D44;
+        border-radius: 10px;
+        margin: 7px;
+        color: black;
+        padding: 5px;
+        width: 100px;
+        text-align: center;
+    }
+
+}
+
+
+@media (max-width:750px) {
+
+    .logo_pagina {
+        width: 60px;
+    }
+
+    .logo-section a {
+        font-size: 15px;
+    }
+
+    .poza_profil img {
+        width: 230px;
+        border-radius: 10%;
+        justify-content: right;
+    }
+
+    .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+
+
+    .navbar-nav {
+        text-align: center;
+        align-items: center;
+    }
+
+}
+
+.column,
+input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+}
